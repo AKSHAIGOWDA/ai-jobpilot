@@ -1,0 +1,21 @@
+{
+  "productName": "AI JobPilot",
+  "version": "0.1.0",
+  "identifier": "dev.jobpilot.desktop",
+  "build": {
+    "devUrl": "http://localhost:3000",
+    "frontendDist": "../frontend/out"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "AI JobPilot",
+        "width": 1280,
+        "height": 840,
+        "minWidth": 960,
+        "minHeight": 640,
+        "resizable": true
+      }
+    ]
+  }
+}

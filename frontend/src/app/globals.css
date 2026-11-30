@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm Editorial Paper Palette (matched to portfolio) */
+    --background: 48 27% 95%;          /* #f7f6f1 --paper */
+    --foreground: 60 9% 7%;            /* #12120f --ink */
+    --card: 0 0% 100%;                 /* #ffffff --card */
+    --card-foreground: 60 9% 7%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 60 9% 7%;
+    --primary: 150 55% 27%;            /* #1f6b45 Forest default */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 49 18% 91%;           /* #edece5 --paper-2 */
+    --secondary-foreground: 60 6% 22%; /* #3a3a34 --ink-2 */
+    --muted: 49 18% 91%;
+    --muted-foreground: 60 5% 35%;     /* #5c5c54 --muted */
+    --accent: 49 18% 91%;
+    --accent-foreground: 60 9% 7%;
+    --destructive: 15 88% 38%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 54 14% 85%;              /* #dddcd3 --line */
+    --input: 54 10% 71%;               /* #b9b8ae --line-strong */
+    --ring: 150 55% 27%;
+    --radius: 0.75rem;
+  }
+
+  /* Portfolio accent swatches */
+  html[data-accent="forest"] {
+    --primary: 150 55% 27%;            /* #1f6b45 */
+    --ring: 150 55% 27%;
+  }
+  html[data-accent="cobalt"] {
+    --primary: 230 81% 52%;            /* #2342e8 */
+    --ring: 230 81% 52%;
+  }
+  html[data-accent="ember"] {
+    --primary: 17 89% 38%;             /* #b83c0b */
+    --ring: 17 89% 38%;
+  }
+  html[data-accent="plum"] {
+    --primary: 273 60% 45%;            /* #7a2eb8 */
+    --ring: 273 60% 45%;
+  }
+
+  .dark {
+    --background: 60 9% 7%;            /* #12120f */
+    --foreground: 48 27% 95%;          /* #f7f6f1 */
+    --card: 60 7% 11%;
+    --card-foreground: 48 27% 95%;
+    --popover: 60 7% 11%;
+    --popover-foreground: 48 27% 95%;
+    --primary: 150 55% 42%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 60 6% 16%;
+    --secondary-foreground: 48 20% 88%;
+    --muted: 60 6% 16%;
+    --muted-foreground: 60 5% 65%;
+    --accent: 60 6% 16%;
+    --accent-foreground: 48 27% 95%;
+    --destructive: 0 62.8% 40%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 60 5% 20%;
+    --input: 60 5% 26%;
+    --ring: 150 55% 42%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  h1, h2, h3, h4 {
+    font-family: "Bricolage Grotesque", "Geist", ui-sans-serif, system-ui, sans-serif;
+    letter-spacing: -0.02em;
+  }
+  code, pre {
+    font-family: "Geist Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+}
